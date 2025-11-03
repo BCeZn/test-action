@@ -16,3 +16,8 @@ def test_greet():
 def test_greet_empty_string():
     """Test the greet function with an empty string."""
     assert greet("") == "Hello, !"
+
+
+def test_greet_failure_case():
+    """Test case that will fail - incorrect expected value."""
+    assert greet("John") == "Hello, Jane!"  # This will fail
